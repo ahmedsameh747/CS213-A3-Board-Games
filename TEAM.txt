@@ -1,0 +1,26 @@
+// File with team details and who did which part of the code
+SECTION:       S21,S22
+
+ZIP_FILE:     CS213_A3_Part 1_S21,S22_20250024_20250424_20250522_20253026
+
+ID1:           20250024
+NAME1:         Ahmed Sameh Abdelsalam
+FILES1:        MemoryBoard.cpp,MemoryBoard.h,main.cpp,Game 1,Game 2,Game 10
+
+ID2:           20250424
+NAME2:         Omar Ayman Mostafa
+FILES2:        main.cpp,Game 3,Game 4 , Game 10
+
+ID3:           20250522
+NAME3:         Mazen Ahmed Mostafa
+FILES3:        MemoryBoard.cpp,MemoryBoard.h,Game 5 ,Game 6 ,Game 10
+
+ID4:           20253026
+NAME4:         Tamir Elrashid Elatta
+FILES4:        Numerical Tictactoe.cpp , Numerical Tictactoe.h , Game 7 ,Game 8 , Game 10
+
+GITHUB:        https://github.com/ahmedsameh747/CS213-A3-Board-Games.git
+VIDEO_DESIGN:  
+VIDEO_GUI:       https://drive.google.com/file/d/160q7l7_2VvD2OLs5g2iDIj6yLvYorKnx/view?usp=drive_link
+ 
+ https://drive.google.com/file/d/1ZENaFy-64cIxf3EkkiXxaNC3iMoBW8A6/view?usp=drive_link
